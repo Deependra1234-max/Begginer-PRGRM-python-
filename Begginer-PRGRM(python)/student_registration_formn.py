@@ -78,7 +78,7 @@ def terminate():
     exit()
 
 def main():
-    while True:  # Simple loop to avoid recursion issues; keeps it minimal
+    while True:
         print("\n" + "=" * 30)
         print("Welcome to LNCT Student System")
         status = f"Logged in as {current_student}" if current_student else "Not logged in"
@@ -105,7 +105,7 @@ def main():
         elif response == '5':
             logout()
         elif response == '6':
-            continue  # Refresh menu without recursion
+            continue
         elif response == '7':
             terminate()
         else:
